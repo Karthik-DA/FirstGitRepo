@@ -4,7 +4,7 @@ The basis for this checklist: SEBI's social-media disclosure circular (26 Feb 20
 > ⚠️ SEBI's Common Advertisement Code consultation (June 2026) may change these rules. Re-check the circulars every quarter. This checklist is not legal advice.
 
 ## A. Identity and disclosure
-- [ ] The reel or caption shows **"[Name], AMFI Registered Mutual Fund Distributor, ARN-XXXXXX"**.
+- [ ] The reel or caption shows **"Karthik Shetty, AMFI Registered Mutual Fund Distributor, ARN-250580"**.
 - [ ] Standard warning: **"Mutual Fund investments are subject to market risks, read all scheme related documents carefully."**
   - Shown on screen for **≥5 seconds**, legible, contrasting colour, AND **read out in the voiceover** at normal speed.
   - Also included in the caption.
@@ -35,7 +35,7 @@ The basis for this checklist: SEBI's social-media disclosure circular (26 Feb 20
 
 ## Disclaimer end-card (last 5 seconds of every reel)
 ```
-[Name] | AMFI Registered Mutual Fund Distributor | ARN-XXXXXX
+Karthik Shetty | AMFI Registered Mutual Fund Distributor | ARN-250580
 Mutual Fund investments are subject to market risks,
 read all scheme related documents carefully.
 For educational purposes only. Not investment advice.

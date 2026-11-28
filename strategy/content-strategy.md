@@ -31,13 +31,13 @@ Re-scan every 2 weeks: Instagram Explore (search "SIP", "mutual fund", "paisa"),
 ## First 30 days
 | # | Pillar | Topic | Status |
 |---|---|---|---|
-| 1 | Myth | SIP is not a mutual fund | Awaiting approval |
-| 2 | Behaviour | Market fell. 3 things NOT to do with your SIP | Awaiting approval |
-| 3 | Basics | 3 money buckets before you invest | Awaiting approval |
-| 4 | Trust | Finfluencer or registered distributor? Check the ARN | Awaiting approval |
-| 5 | Basics | Why a small SIP feels slow (the patience curve) | Awaiting approval |
-| 6 | Seasonal | ELSS and the tax-saving season starting (generic, no schemes) | Auto (rules) |
-| 7 | Myth | "I need a lot of money to start investing" | Auto |
+| 1 | Myth | SIP is not a mutual fund | ✅ Approved |
+| 2 | Behaviour | Market fell. 3 things NOT to do with your SIP | ✅ Approved |
+| 3 | Basics | 3 money buckets before you invest | ✅ Approved |
+| 4 | Trust | Finfluencer or registered distributor? Check the ARN | ✅ Approved |
+| 5 | Basics | Why a small SIP feels slow (the patience curve) | ✅ Approved |
+| 6 | Myth | "Investing shuru karne ke liye bahut paisa chahiye" | ✅ Auto-produced |
+| 7 | Seasonal | ELSS and the tax-saving season (generic, no schemes) | ⚠️ Tax topic, so it goes to the owner first |
 | 8 | Behaviour | Lifestyle inflation after a hike: the step-up SIP idea | Auto |
 | 9 | Basics | Direct vs Regular plans, explained honestly | Auto |
 | 10 | Trust | What a distributor actually does for you | Auto |

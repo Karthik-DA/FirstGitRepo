@@ -4,11 +4,11 @@ For each reel, the owner replies with: **Approve / Edit / Reject**, plus the rea
 
 | Reel | Topic | Pillar | Hook style | Visual style | Decision | Owner's reason / edits | Scores (Topic/Hook/Visual/Tone, 1–5) |
 |---|---|---|---|---|---|---|---|
-| 01 | SIP ≠ mutual fund | Myth | Contrarian statement | AI character + 3D graphic | ⏳ | | |
-| 02 | Market fell: 3 don'ts | Behaviour | Warning / list | Lifestyle + comedy | ⏳ | | |
-| 03 | 3 money buckets | Basics | "Don't do X until Y" | Metaphor objects (jars) | ⏳ | | |
-| 04 | Check the ARN | Trust | Question + urgency-free check | Phone/UI + talking head | ⏳ | | |
-| 05 | Patience curve | Basics | Empathy ("feels useless?") | Nature metaphor + chart | ⏳ | | |
+| 01 | SIP ≠ mutual fund | Myth | Contrarian statement | AI character + 3D graphic | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
+| 02 | Market fell: 3 don'ts | Behaviour | Warning / list | Lifestyle + comedy | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
+| 03 | 3 money buckets | Basics | "Don't do X until Y" | Metaphor objects (jars) | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
+| 04 | Check the ARN | Trust | Question + urgency-free check | Phone/UI + talking head | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
+| 05 | Patience curve | Basics | Empathy ("feels useless?") | Nature metaphor + chart | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
 
 ## Performance (fill after posting)
 | Reel | Posted | Views 48h | Avg watch % | Saves | Shares | Comments | DMs / leads |

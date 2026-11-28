@@ -1,21 +1,21 @@
 # Reel 02 – "Market fell? 3 things NOT to do with your SIP"
-**Pillar:** Investor behaviour · **Length:** ~42s · **Status:** ⏳ Awaiting approval
+**Pillar:** Investor behaviour · **Length:** ~42s · **Status:** ✅ Approved by owner (28 Nov 2026) · Language: Hinglish
 
 ## Hook (0–2s)
-On-screen: **"Market is red 🔴 DON'T do these 3 things"**
-VO: "Markets fell and your portfolio is red? Please don't do these three things."
+On-screen: **"Market laal hai 🔴 Yeh 3 galtiyan MAT karna"**
+VO: "Market gira aur portfolio laal ho gaya? Please yeh teen galtiyan mat karna."
 
-## Script / Voiceover
+## Script / Voiceover (Hinglish)
 | Time | VO | On-screen |
 |---|---|---|
-| 0–4s | Hook (above) | Market red? 🔴 |
-| 4–12s | "One: don't stop your SIP in panic. Falls are part of equity investing, and SIPs are built to keep going through ups and downs." | ❌ 1. Panic-stop SIP |
-| 12–20s | "Two: don't check your portfolio ten times a day. Daily noise is not your long-term goal." | ❌ 2. Refresh 10x a day |
-| 20–28s | "Three: don't act on a random reel or WhatsApp tip. Check who is talking, and whether they are registered." | ❌ 3. Follow random tips |
-| 28–36s | "Instead, review your goal and your time horizon. If anything changed, talk to a registered professional." | ✅ Review goal + horizon |
+| 0–4s | Hook (above) | Market laal? 🔴 |
+| 4–12s | "Ek: ghabra ke apni SIP band mat karo. Girawat equity investing ka hissa hai, aur SIP ups and downs dono mein chalte rehne ke liye hi bani hai." | ❌ 1. Panic mein SIP band |
+| 12–20s | "Do: din mein dus baar portfolio check mat karo. Roz ka noise aapka long-term goal nahi hai." | ❌ 2. Din mein 10 baar check |
+| 20–28s | "Teen: kisi random reel ya WhatsApp tip pe action mat lo. Pehle check karo kaun bol raha hai, aur kya woh registered hai." | ❌ 3. Random tips follow karna |
+| 28–36s | "Iski jagah apna goal aur time horizon review karo. Kuch badla hai, toh kisi registered professional se baat karo." | ✅ Goal + time horizon review |
 | 36–42s | Disclaimer VO | End-card |
 
-## Google Flow prompts (9:16 · Veo 3.1 · 8s)
+## Google Flow prompts (9:16 · Veo 3.1 · 8s · add your saved presenter image as an Ingredient)
 **Scene 1**
 ```
 Vertical 9:16. Close-up of a smartphone held by an Indian man's hand, the screen glowing with an abstract red downward line chart (no numbers, no logos). The man's worried face is softly out of focus behind the phone. Evening indoor light, moody cinematic tones. No text overlays.
@@ -34,7 +34,7 @@ Vertical 9:16. A smartphone screen shows a flood of chat bubbles with rocket and
 ```
 **Scene 5**
 ```
-Vertical 9:16. [CHARACTER] at his desk, calm and composed, closes a laptop, looks into the camera and gives a reassuring nod. A notebook beside him has a simple hand-drawn upward path toward a flag. Soft warm light, slow push-in. No narration.
+Vertical 9:16. The presenter from the reference image, at a desk, calm and composed, closes a laptop, looks into the camera and gives a reassuring nod. A notebook on the desk has a simple hand-drawn upward path toward a flag. Soft warm light, slow push-in. No narration.
 ```
 
 ## Caption
@@ -49,7 +49,7 @@ Market red? 🔴 Breathe first.
 
 Save this for the next market dip 📌
 
-[Name] | AMFI Registered Mutual Fund Distributor | ARN-XXXXXX
+Karthik Shetty | AMFI Registered Mutual Fund Distributor | ARN-250580
 Mutual Fund investments are subject to market risks, read all scheme related documents carefully. For educational purposes only. Past performance may or may not be sustained in future.
 
 #StockMarketIndia #SIP #MutualFunds #InvestorBehaviour #LongTermInvesting #PersonalFinanceIndia #MarketCrash #FinancialLiteracy #MoneyMindset
