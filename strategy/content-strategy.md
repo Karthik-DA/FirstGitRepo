@@ -37,7 +37,7 @@ Re-scan every 2 weeks: Instagram Explore (search "SIP", "mutual fund", "paisa"),
 | 4 | Trust | Finfluencer or registered distributor? Check the ARN | ✅ Approved |
 | 5 | Basics | Why a small SIP feels slow (the patience curve) | ✅ Approved |
 | 6 | Myth | "Investing shuru karne ke liye bahut paisa chahiye" | ✅ Auto-produced |
-| 7 | Seasonal | ELSS and the tax-saving season (generic, no schemes) | ⚠️ Tax topic, so it goes to the owner first |
+| 7 | Seasonal | ELSS and the tax-saving season (generic, no schemes) | ✅ Approved by owner (escalated), produced |
 | 8 | Behaviour | Lifestyle inflation after a hike: the step-up SIP idea | Auto |
 | 9 | Basics | Direct vs Regular plans, explained honestly | Auto |
 | 10 | Trust | What a distributor actually does for you | Auto |

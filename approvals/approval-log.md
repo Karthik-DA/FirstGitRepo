@@ -10,6 +10,11 @@ For each reel, the owner replies with: **Approve / Edit / Reject**, plus the rea
 | 04 | Check the ARN | Trust | Question + urgency-free check | Phone/UI + talking head | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
 | 05 | Patience curve | Basics | Empathy ("feels useless?") | Nature metaphor + chart | ✅ Approved 28-Nov-2026 | Approved as planned. Hinglish, AI presenter from the owner's Flow image | – |
 
+## Escalations (after reel 5)
+| Reel | Topic | Why escalated | Decision |
+|---|---|---|---|
+| 07 | ELSS and the tax season | Tax topic (fixed rule 2) | ✅ Approved by owner, 28-Nov-2026 |
+
 ## Performance (fill after posting)
 | Reel | Posted | Views 48h | Avg watch % | Saves | Shares | Comments | DMs / leads |
 |---|---|---|---|---|---|---|---|
